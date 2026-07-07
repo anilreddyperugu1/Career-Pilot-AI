@@ -1,0 +1,7 @@
+APP_NAME = "CareerPilot AI"
+
+API_VERSION = "v1"
+
+PROJECT_VERSION = "1.0.0"
+
+API_PREFIX = f"/api/{API_VERSION}"
